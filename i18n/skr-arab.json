@@ -1,9 +1,24 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"bs-uemoduledocx-extension-description": "DOCX وچ برآمد ݙیندی ہے",
+	"bs-uemoduledocx-pref-SuppressNS": "DOCX وچ ناں تھاں اڳیتر لکاؤ",
+	"bs-uemoduledocx-widgetlink-single-text": "DOCX اکیلا صفحہ",
+	"bs-uemoduledocx-widgetlink-single-title": "ایں صفحے کوں DOCX وانگوں برآمد کرو۔",
+	"bs-uemoduledocx-overview-title": "Microsoft&reg; Office Open XML (DOCX)",
+	"bs-uemoduledocx-overview-description": "صفحے Microsoft DOCX وچ برآمد کریندی ہے۔",
 	"bs-uemoduledocx-overview-webservice-state-not-ok": "دستیاب کائنی",
-	"bs-uemoduledocx-overview-webservice-state-ok": "دستیاب"
+	"bs-uemoduledocx-overview-webservice-state-ok": "دستیاب",
+	"bs-uemoduledocx-overview-webservice-webadmin": "DOCXService (BShtml2DOCX) ویب انٹرفیس",
+	"bs-uemoduledocx-overview-webservice-state": "DOCXService (BShtml2DOCX) حالت",
+	"bs-uemoduledocx-widgetlink-subpages-text": "DOCX صفحہ ذیلی صفحیاں نال",
+	"bs-uemoduledocx-widgetlink-subpages-title": "ایں صفحے تے سارے ذیلی صفحے DOCX وانگوں برآمد کرو۔",
+	"action-uemoduledocxsubpages-export": "صفحہ، سارے ذیلی صفحیاں سمیت، DOCX وچ برآمد کرو",
+	"right-uemoduledocxsubpages-export": "سارے ذیلی صفحاں سمیت صفحہ DOCX وچ برآمد کرو",
+	"action-uemoduledocx-export": "صفحہ DOCX وچ برآمد کرو",
+	"right-uemoduledocx-export": "صفحہ DOCX وچ برآمد کرو"
 }
